@@ -1,0 +1,6 @@
+{
+  "name": "TV Fácil",
+  "description": "Televisión gratuita con botones grandes y claros: canales dominicanos y Enlace de Costa Rica, diseñada para adultos mayores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
